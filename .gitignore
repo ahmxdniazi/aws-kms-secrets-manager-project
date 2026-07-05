@@ -1,0 +1,11 @@
+# AWS
+.aws/
+*.pem
+
+# Local test artifacts
+test.txt
+bucket-policy.json
+
+# OS files
+.DS_Store
+Thumbs.db
